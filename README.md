@@ -1,20 +1,39 @@
-# ZimaOS AppStore Source
+<div align="center">
+  <img src="assets/nexus/banner.svg" alt="Nexus Hub — One Hub. Total Control." width="720">
+</div>
 
-[![GitHub issues by-label](https://img.shields.io/github/issues/IceWhaleTech/CasaOS-AppStore/help%20wanted?label=help%20wanted&style=for-the-badge)](https://github.com/IceWhaleTech/CasaOS-AppStore/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) [![GitHub contributors](https://img.shields.io/github/contributors/IceWhaleTech/CasaOS-AppStore?style=for-the-badge)](https://github.com/IceWhaleTech/CasaOS-AppStore/graphs/contributors)
+# Nexus Hub — CasaOS/ZimaOS catalog fork
 
-This repository hosts the source definitions for the official ZimaOS app store.
+**Simplify deployment. Unify management. Empower users.**
 
-For third-party store maintainers who want to reuse the official build and publish approach, start with [Official Actions and Workflows](./docs/guides/official-actions-and-workflows.md).
+An independent application catalog project forked from [IceWhaleTech/CasaOS-AppStore](https://github.com/IceWhaleTech/CasaOS-AppStore).
 
-## Documentation
+## Purpose
 
-- [Contributing Guide](./CONTRIBUTING.md)
-- [Third-party Store Guide](./docs/guides/third-party-store-guide.md)
-- [Official Actions and Workflows](./docs/guides/official-actions-and-workflows.md)
+Private. Modular. Independent.
 
-## Third-party Store List
+- Docker applications and ARM64 home servers.
+- Fan control and hardware monitoring.
+- Network and 5G modem management.
+- AetherWRT and Axion OS integration.
 
-- [Awesome Store list](https://awesome.casaos.io/content/3rd-party-app-stores/list.html)
+The custom integrations are development goals, not claims of currently available applications. This branding change does not publish an independent app store.
+
+## Build and contribute
+
+- [Upstream documentation](UPSTREAM.md) · [Third-party store guide](docs/guides/third-party-store-guide.md)
+- [Architecture](ARCHITECTURE.md) · [Roadmap](ROADMAP.md) · [Fork contributions](CONTRIBUTING-NEXUS.md)
+- [Fork Actions](https://github.com/ManiMaran420/CasaOS-AppStore/actions)
+
+Existing catalog metadata, application manifests, build actions and release identifiers remain unchanged. Review publishing targets before creating a release.
+
+## Special thanks
+
+**Our sincere gratitude to IceWhale Technology, the CasaOS and ZimaOS teams, and all upstream contributors. Their innovation and dedication made Nexus Hub possible.**
+
+The original [Apache-2.0 license](LICENSE), component licenses and copyright notices are preserved. See [NOTICE](NOTICE.md).
+
+**Own your infrastructure. Control your technology.**
 
 ## Contributors
 
