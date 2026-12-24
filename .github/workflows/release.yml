@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - test
   workflow_dispatch:
     inputs:
       base_url:
@@ -101,7 +102,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: store-deliverables
+          name: TEST-Nexus-Hub-store-candidate
           path: |
             dist
             dist/store/main.zip
