@@ -23,7 +23,7 @@ The custom integrations are development goals, not claims of currently available
 
 - [Upstream documentation](UPSTREAM.md) · [Third-party store guide](docs/guides/third-party-store-guide.md)
 - [Architecture](ARCHITECTURE.md) · [Roadmap](ROADMAP.md) · [Fork contributions](CONTRIBUTING-NEXUS.md)
-- [Fork Actions](https://github.com/ManiMaran420/CasaOS-AppStore/actions)
+- [Fork Actions](https://github.com/ManiMaran420/Nexus-Hub/actions)
 
 Existing catalog metadata, application manifests, build actions and release identifiers remain unchanged. Review publishing targets before creating a release.
 
